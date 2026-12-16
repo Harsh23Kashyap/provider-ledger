@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-12-16T03:23:26Z",
+  "available_disk_bytes": 94519558144,
+  "budget_seconds": 18000,
+  "store_limit_bytes": 4294967296,
+  "reserve_bytes": 2147483648,
+  "source": "https://zenodo.org/api/records/15733582/files/hosting.csv/content",
+  "whole_file_required": true,
+  "python": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "sqlite_version": "3.45.1"
+}

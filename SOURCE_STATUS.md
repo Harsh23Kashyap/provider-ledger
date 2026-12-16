@@ -1,0 +1,3 @@
+# Post-run source status
+
+SOURCE_READING.md and EXECUTION_RECEIPT.json preserve the pre-execution intake status and are not current outcome reports. Their sample-only/full-hash-not-yet-checked language is historical. The first frozen run at8953e1b5df78729bb3f8275ac2a99bd40382317d, workflow49709538177, completed successfully. All8,211,180,688bytes match the registeredMD5 and recordedSHA256; first cloud artifacts and first local reaggregation were retained separately. FINDINGS.md and qa/first-cloud/source-receipt.json are the current source/result evidence. No scientific repeat, alternative dataset or prefix replacement occurred.

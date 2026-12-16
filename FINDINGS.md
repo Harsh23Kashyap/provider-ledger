@@ -1,0 +1,15 @@
+# Provider Ledger — accounting units change the hosting concentration result
+
+The first full run consumed all 8,211,180,688 source bytes and matched the registered MD5. It parsed 44,284,242 rows, selected 2,730,542 records under the frozen country/rank rules and retained 1,481,427 complete known-provider country-origin records. All 150 target countries were present; the registered primary is complete.
+
+Mean absolute country HHI difference, fractional-origin minus record weighting, is **0.06628429867191303**. Every signed difference is negative, from −0.11411902276443137 to −0.02380235007296376. The median absolute difference is 0.06581819954755633. This is a deterministic historical accounting sensitivity, not reduced real-world dependence or improved resilience. The strong distinct origin-provider incidence control separates repeated observations from multiple-provider allocation and must remain visible.
+
+Across countries, record mass totals 2,719,993, distinct incidence mass 1,491,073 and fractional-origin mass 1,481,427. These denominators answer different questions; no arm is asserted to be ground truth. There are 8,291 multihomed country-origin records, and 143 of 150 countries change display rank between record and fractional weighting. Ranks use the prospectively declared rounding and country-code tie rule. A country-origin can recur across country audiences; totals are not globally unique sites, traffic or users.
+
+The registered scope is the released positive rank-magnitude≤10,000 cohort, not an exact ordering of 10,000 websites or the paper’s exact cohort. Country NA is Namibia, not missing. Any origin with a missing provider observation is excluded from all matched arms and its coverage is reported. The observed provider is the last content-serving organization, not necessarily the origin host. DNS, certificate, current provider changes, outages and failover are outside this audit.
+
+The complete-byte checksum and source receipts are retained. The cloud checker and a separate local Decimal50 reaggregation agree over all 1,481,427 saved origin projections and all 150 countries. This independently checks arithmetic over the same saved projection; it is not a separate original-CSV ingestion. No transfer, scientific workflow or unfavorable country was rerun or replaced. No confidence interval is attached to this fixed conditional census.
+
+The application will expose all countries, all three HHI arms, provider mass/coverage and conditional “any observed” versus “sole observed” provider shares. A source-bound export can support a denominator review; it cannot predict a provider outage’s causal impact. Fractional HHI does not use the paper’s finite-count correction, whose derivation does not apply to fractional masses. Full paper terminology, data attribution and limitations remain available.
+
+No paper figure or raw CSV is redistributed by the website. Derived data retain the source CC BY4.0 attribution. No live probing or outreach is performed.

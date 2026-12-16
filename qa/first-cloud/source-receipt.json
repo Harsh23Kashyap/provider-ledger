@@ -1,0 +1,618 @@
+{
+  "bytes": 8211180688,
+  "md5": "6f92b7f9f4d9f47b51a10fff3ec40ad1",
+  "sha256": "d10a0271e9249a40a90010d6d00cc41ad864e180c5e6fa61474ee2d35e780f23",
+  "full_file_verified": true,
+  "source": "https://zenodo.org/api/records/15733582/files/hosting.csv/content",
+  "counts": {
+    "global": {
+      "all_rows": 44284242,
+      "above_rank_threshold_rows": 39258006,
+      "selected_rows": 2730542,
+      "outside_target_country_rows": 2295694,
+      "empty_provider_rows": 10499
+    },
+    "countries": {
+      "AE": {
+        "selected_rows": 19351,
+        "empty_provider_rows": 86
+      },
+      "AF": {
+        "selected_rows": 17340,
+        "empty_provider_rows": 84
+      },
+      "AL": {
+        "selected_rows": 19439,
+        "empty_provider_rows": 38
+      },
+      "AM": {
+        "selected_rows": 16969,
+        "empty_provider_rows": 79
+      },
+      "AO": {
+        "selected_rows": 18702,
+        "empty_provider_rows": 67
+      },
+      "AR": {
+        "selected_rows": 18012,
+        "empty_provider_rows": 66
+      },
+      "AT": {
+        "selected_rows": 17345,
+        "empty_provider_rows": 25
+      },
+      "AU": {
+        "selected_rows": 21129,
+        "empty_provider_rows": 32
+      },
+      "AZ": {
+        "selected_rows": 17134,
+        "empty_provider_rows": 109
+      },
+      "BA": {
+        "selected_rows": 16164,
+        "empty_provider_rows": 52
+      },
+      "BD": {
+        "selected_rows": 17912,
+        "empty_provider_rows": 195
+      },
+      "BE": {
+        "selected_rows": 17690,
+        "empty_provider_rows": 16
+      },
+      "BF": {
+        "selected_rows": 16546,
+        "empty_provider_rows": 44
+      },
+      "BG": {
+        "selected_rows": 15339,
+        "empty_provider_rows": 23
+      },
+      "BH": {
+        "selected_rows": 19866,
+        "empty_provider_rows": 86
+      },
+      "BJ": {
+        "selected_rows": 18144,
+        "empty_provider_rows": 78
+      },
+      "BN": {
+        "selected_rows": 20722,
+        "empty_provider_rows": 26
+      },
+      "BO": {
+        "selected_rows": 18161,
+        "empty_provider_rows": 53
+      },
+      "BR": {
+        "selected_rows": 19572,
+        "empty_provider_rows": 63
+      },
+      "BW": {
+        "selected_rows": 20135,
+        "empty_provider_rows": 54
+      },
+      "BY": {
+        "selected_rows": 14538,
+        "empty_provider_rows": 60
+      },
+      "CA": {
+        "selected_rows": 19949,
+        "empty_provider_rows": 44
+      },
+      "CD": {
+        "selected_rows": 18142,
+        "empty_provider_rows": 50
+      },
+      "CH": {
+        "selected_rows": 18205,
+        "empty_provider_rows": 17
+      },
+      "CI": {
+        "selected_rows": 17579,
+        "empty_provider_rows": 60
+      },
+      "CL": {
+        "selected_rows": 18479,
+        "empty_provider_rows": 64
+      },
+      "CM": {
+        "selected_rows": 18194,
+        "empty_provider_rows": 80
+      },
+      "CO": {
+        "selected_rows": 18528,
+        "empty_provider_rows": 59
+      },
+      "CR": {
+        "selected_rows": 18880,
+        "empty_provider_rows": 49
+      },
+      "CU": {
+        "selected_rows": 18740,
+        "empty_provider_rows": 88
+      },
+      "CY": {
+        "selected_rows": 18464,
+        "empty_provider_rows": 67
+      },
+      "CZ": {
+        "selected_rows": 15254,
+        "empty_provider_rows": 21
+      },
+      "DE": {
+        "selected_rows": 17725,
+        "empty_provider_rows": 34
+      },
+      "DK": {
+        "selected_rows": 16966,
+        "empty_provider_rows": 23
+      },
+      "DO": {
+        "selected_rows": 19219,
+        "empty_provider_rows": 44
+      },
+      "DZ": {
+        "selected_rows": 18142,
+        "empty_provider_rows": 114
+      },
+      "EC": {
+        "selected_rows": 18044,
+        "empty_provider_rows": 61
+      },
+      "EE": {
+        "selected_rows": 15772,
+        "empty_provider_rows": 22
+      },
+      "EG": {
+        "selected_rows": 18393,
+        "empty_provider_rows": 135
+      },
+      "ES": {
+        "selected_rows": 17995,
+        "empty_provider_rows": 51
+      },
+      "ET": {
+        "selected_rows": 19546,
+        "empty_provider_rows": 163
+      },
+      "FI": {
+        "selected_rows": 17210,
+        "empty_provider_rows": 9
+      },
+      "FR": {
+        "selected_rows": 18177,
+        "empty_provider_rows": 20
+      },
+      "GA": {
+        "selected_rows": 17764,
+        "empty_provider_rows": 42
+      },
+      "GB": {
+        "selected_rows": 20422,
+        "empty_provider_rows": 53
+      },
+      "GE": {
+        "selected_rows": 17157,
+        "empty_provider_rows": 79
+      },
+      "GH": {
+        "selected_rows": 19196,
+        "empty_provider_rows": 72
+      },
+      "GP": {
+        "selected_rows": 17288,
+        "empty_provider_rows": 8
+      },
+      "GR": {
+        "selected_rows": 16020,
+        "empty_provider_rows": 26
+      },
+      "GT": {
+        "selected_rows": 18548,
+        "empty_provider_rows": 48
+      },
+      "HK": {
+        "selected_rows": 20688,
+        "empty_provider_rows": 87
+      },
+      "HN": {
+        "selected_rows": 19349,
+        "empty_provider_rows": 42
+      },
+      "HR": {
+        "selected_rows": 16002,
+        "empty_provider_rows": 43
+      },
+      "HT": {
+        "selected_rows": 18447,
+        "empty_provider_rows": 64
+      },
+      "HU": {
+        "selected_rows": 15631,
+        "empty_provider_rows": 18
+      },
+      "ID": {
+        "selected_rows": 19188,
+        "empty_provider_rows": 126
+      },
+      "IE": {
+        "selected_rows": 19350,
+        "empty_provider_rows": 30
+      },
+      "IL": {
+        "selected_rows": 18122,
+        "empty_provider_rows": 43
+      },
+      "IN": {
+        "selected_rows": 18098,
+        "empty_provider_rows": 122
+      },
+      "IQ": {
+        "selected_rows": 18714,
+        "empty_provider_rows": 105
+      },
+      "IR": {
+        "selected_rows": 13742,
+        "empty_provider_rows": 314
+      },
+      "IS": {
+        "selected_rows": 18557,
+        "empty_provider_rows": 16
+      },
+      "IT": {
+        "selected_rows": 18029,
+        "empty_provider_rows": 32
+      },
+      "JM": {
+        "selected_rows": 20071,
+        "empty_provider_rows": 34
+      },
+      "JO": {
+        "selected_rows": 18876,
+        "empty_provider_rows": 99
+      },
+      "JP": {
+        "selected_rows": 19117,
+        "empty_provider_rows": 27
+      },
+      "KE": {
+        "selected_rows": 18787,
+        "empty_provider_rows": 84
+      },
+      "KG": {
+        "selected_rows": 15689,
+        "empty_provider_rows": 105
+      },
+      "KH": {
+        "selected_rows": 20154,
+        "empty_provider_rows": 55
+      },
+      "KR": {
+        "selected_rows": 17123,
+        "empty_provider_rows": 180
+      },
+      "KW": {
+        "selected_rows": 19703,
+        "empty_provider_rows": 67
+      },
+      "KZ": {
+        "selected_rows": 15108,
+        "empty_provider_rows": 98
+      },
+      "LA": {
+        "selected_rows": 19382,
+        "empty_provider_rows": 33
+      },
+      "LB": {
+        "selected_rows": 19178,
+        "empty_provider_rows": 92
+      },
+      "LK": {
+        "selected_rows": 18088,
+        "empty_provider_rows": 84
+      },
+      "LT": {
+        "selected_rows": 15774,
+        "empty_provider_rows": 32
+      },
+      "LU": {
+        "selected_rows": 19244,
+        "empty_provider_rows": 45
+      },
+      "LV": {
+        "selected_rows": 15922,
+        "empty_provider_rows": 36
+      },
+      "LY": {
+        "selected_rows": 18681,
+        "empty_provider_rows": 108
+      },
+      "MA": {
+        "selected_rows": 18194,
+        "empty_provider_rows": 86
+      },
+      "MD": {
+        "selected_rows": 15828,
+        "empty_provider_rows": 65
+      },
+      "ME": {
+        "selected_rows": 16837,
+        "empty_provider_rows": 48
+      },
+      "MG": {
+        "selected_rows": 18538,
+        "empty_provider_rows": 56
+      },
+      "MK": {
+        "selected_rows": 17547,
+        "empty_provider_rows": 51
+      },
+      "ML": {
+        "selected_rows": 17060,
+        "empty_provider_rows": 63
+      },
+      "MM": {
+        "selected_rows": 19980,
+        "empty_provider_rows": 78
+      },
+      "MN": {
+        "selected_rows": 17907,
+        "empty_provider_rows": 62
+      },
+      "MO": {
+        "selected_rows": 21368,
+        "empty_provider_rows": 31
+      },
+      "MQ": {
+        "selected_rows": 17265,
+        "empty_provider_rows": 12
+      },
+      "MT": {
+        "selected_rows": 19999,
+        "empty_provider_rows": 41
+      },
+      "MU": {
+        "selected_rows": 19432,
+        "empty_provider_rows": 60
+      },
+      "MV": {
+        "selected_rows": 20468,
+        "empty_provider_rows": 70
+      },
+      "MW": {
+        "selected_rows": 20124,
+        "empty_provider_rows": 43
+      },
+      "MX": {
+        "selected_rows": 18680,
+        "empty_provider_rows": 56
+      },
+      "MY": {
+        "selected_rows": 19240,
+        "empty_provider_rows": 60
+      },
+      "MZ": {
+        "selected_rows": 18523,
+        "empty_provider_rows": 83
+      },
+      "NA": {
+        "selected_rows": 19923,
+        "empty_provider_rows": 41
+      },
+      "NG": {
+        "selected_rows": 18352,
+        "empty_provider_rows": 101
+      },
+      "NI": {
+        "selected_rows": 19178,
+        "empty_provider_rows": 37
+      },
+      "NL": {
+        "selected_rows": 18127,
+        "empty_provider_rows": 46
+      },
+      "NO": {
+        "selected_rows": 17986,
+        "empty_provider_rows": 28
+      },
+      "NP": {
+        "selected_rows": 18597,
+        "empty_provider_rows": 66
+      },
+      "NZ": {
+        "selected_rows": 19699,
+        "empty_provider_rows": 25
+      },
+      "OM": {
+        "selected_rows": 19200,
+        "empty_provider_rows": 113
+      },
+      "PA": {
+        "selected_rows": 19006,
+        "empty_provider_rows": 43
+      },
+      "PE": {
+        "selected_rows": 18339,
+        "empty_provider_rows": 74
+      },
+      "PG": {
+        "selected_rows": 20669,
+        "empty_provider_rows": 43
+      },
+      "PH": {
+        "selected_rows": 20296,
+        "empty_provider_rows": 115
+      },
+      "PK": {
+        "selected_rows": 18038,
+        "empty_provider_rows": 152
+      },
+      "PL": {
+        "selected_rows": 16848,
+        "empty_provider_rows": 22
+      },
+      "PR": {
+        "selected_rows": 19739,
+        "empty_provider_rows": 48
+      },
+      "PS": {
+        "selected_rows": 18712,
+        "empty_provider_rows": 156
+      },
+      "PT": {
+        "selected_rows": 17828,
+        "empty_provider_rows": 44
+      },
+      "PY": {
+        "selected_rows": 18435,
+        "empty_provider_rows": 46
+      },
+      "QA": {
+        "selected_rows": 19542,
+        "empty_provider_rows": 84
+      },
+      "RE": {
+        "selected_rows": 16910,
+        "empty_provider_rows": 7
+      },
+      "RO": {
+        "selected_rows": 16504,
+        "empty_provider_rows": 46
+      },
+      "RS": {
+        "selected_rows": 15553,
+        "empty_provider_rows": 43
+      },
+      "RU": {
+        "selected_rows": 14867,
+        "empty_provider_rows": 86
+      },
+      "RW": {
+        "selected_rows": 19873,
+        "empty_provider_rows": 60
+      },
+      "SA": {
+        "selected_rows": 18979,
+        "empty_provider_rows": 93
+      },
+      "SD": {
+        "selected_rows": 18579,
+        "empty_provider_rows": 160
+      },
+      "SE": {
+        "selected_rows": 17982,
+        "empty_provider_rows": 66
+      },
+      "SG": {
+        "selected_rows": 20707,
+        "empty_provider_rows": 94
+      },
+      "SI": {
+        "selected_rows": 15299,
+        "empty_provider_rows": 20
+      },
+      "SK": {
+        "selected_rows": 14979,
+        "empty_provider_rows": 19
+      },
+      "SN": {
+        "selected_rows": 17789,
+        "empty_provider_rows": 38
+      },
+      "SO": {
+        "selected_rows": 19781,
+        "empty_provider_rows": 97
+      },
+      "SV": {
+        "selected_rows": 18938,
+        "empty_provider_rows": 45
+      },
+      "SY": {
+        "selected_rows": 18364,
+        "empty_provider_rows": 253
+      },
+      "TG": {
+        "selected_rows": 18271,
+        "empty_provider_rows": 88
+      },
+      "TH": {
+        "selected_rows": 18957,
+        "empty_provider_rows": 71
+      },
+      "TJ": {
+        "selected_rows": 15449,
+        "empty_provider_rows": 108
+      },
+      "TM": {
+        "selected_rows": 14984,
+        "empty_provider_rows": 60
+      },
+      "TN": {
+        "selected_rows": 18173,
+        "empty_provider_rows": 99
+      },
+      "TR": {
+        "selected_rows": 16781,
+        "empty_provider_rows": 290
+      },
+      "TT": {
+        "selected_rows": 20106,
+        "empty_provider_rows": 51
+      },
+      "TW": {
+        "selected_rows": 18236,
+        "empty_provider_rows": 76
+      },
+      "TZ": {
+        "selected_rows": 18321,
+        "empty_provider_rows": 95
+      },
+      "UA": {
+        "selected_rows": 16152,
+        "empty_provider_rows": 51
+      },
+      "UG": {
+        "selected_rows": 18869,
+        "empty_provider_rows": 53
+      },
+      "US": {
+        "selected_rows": 21153,
+        "empty_provider_rows": 78
+      },
+      "UY": {
+        "selected_rows": 17714,
+        "empty_provider_rows": 40
+      },
+      "UZ": {
+        "selected_rows": 16004,
+        "empty_provider_rows": 119
+      },
+      "VE": {
+        "selected_rows": 18793,
+        "empty_provider_rows": 58
+      },
+      "VN": {
+        "selected_rows": 17098,
+        "empty_provider_rows": 86
+      },
+      "YE": {
+        "selected_rows": 18387,
+        "empty_provider_rows": 383
+      },
+      "ZA": {
+        "selected_rows": 18533,
+        "empty_provider_rows": 55
+      },
+      "ZM": {
+        "selected_rows": 19565,
+        "empty_provider_rows": 62
+      },
+      "ZW": {
+        "selected_rows": 19366,
+        "empty_provider_rows": 40
+      }
+    }
+  }
+}

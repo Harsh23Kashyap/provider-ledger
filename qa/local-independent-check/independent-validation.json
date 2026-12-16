@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "source_full_hash_verified": true,
+  "independent_decimal_country_aggregates": 150,
+  "origin_records_checked": 1481427,
+  "missing_target_countries": [],
+  "training_or_network_performed": false,
+  "scope": "Independent aggregation from the same saved eligible-origin projection; not an independent source measurement or ingestion."
+}

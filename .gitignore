@@ -1,4 +1,3 @@
 __pycache__/
-first-results/
-*.sqlite
+_site/
 .DS_Store

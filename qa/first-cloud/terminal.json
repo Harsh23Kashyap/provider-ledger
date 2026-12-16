@@ -1,0 +1,13 @@
+{
+  "state": "full_transfer_and_aggregation_terminal",
+  "countries_registered": 150,
+  "countries_with_eligible_origins": 150,
+  "primary_state": "complete",
+  "finished_utc": "2026-12-16T04:42:15Z",
+  "files": {
+    "source-receipt.json": "7d91a4df8de98b4e4a21de1b638914ede4842fb25b40faf13a07c833ab37379a",
+    "results.json": "7912b1ce283f16ac05b56ae331831e2620c6e5c49e46634d87d1f4446a09af4e",
+    "provider-metadata.json": "730b5b839f817f7c02a3bfda70efd65ae85cf4e096740500cdc44924c6d5c3f0",
+    "origin-evidence.jsonl.gz": "5c29e2c9375f7b0067e0da8843eaa62c861683d96085dd37ced16a3925e0e758"
+  }
+}
