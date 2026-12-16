@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-16",
+  "identity_source": "https://www.cs.stanford.edu/people/zakir-durumeric",
+  "personal_source": "https://zakird.com/",
+  "original294_name_and_surname_match": false,
+  "prior179_name_and_surname_match": false,
+  "paper": "https://zakird.com/papers/centralization.pdf",
+  "paper_pages": 22,
+  "paper_full_read": false,
+  "read_so_far": "Abstract,sourceidentity,openingmetricssections only; fullpaper/figures/artifactpending",
+  "released_data_link": "https://doi.org/10.5281/zenodo.15733582",
+  "research_execution": false,
+  "new_mail_sent": false,
+  "pdf_sha256": "c88e3a60f8f51698ddd88533e1841ba49e7415d584652a936641b9704dc7b5ad",
+  "local_layout_lines": 2156,
+  "read_layout_ranges": [
+    [
+      1,
+      270
+    ],
+    [
+      271,
+      470
+    ],
+    [
+      471,
+      690
+    ],
+    [
+      691,
+      900
+    ],
+    [
+      901,
+      1120
+    ],
+    [
+      1121,
+      1350
+    ],
+    [
+      1351,
+      1640
+    ],
+    [
+      1641,
+      1800
+    ],
+    [
+      1801,
+      1920
+    ],
+    [
+      1921,
+      2030
+    ],
+    [
+      2031,
+      2156
+    ]
+  ],
+  "figures_visually_inspected": true,
+  "full_reading_complete": true,
+  "full_text_read_to_EOF": true,
+  "truncated_preview_recovered": true,
+  "artifact": {
+    "record": "https://zenodo.org/records/15733582",
+    "license": "CC-BY-4.0",
+    "files_total_bytes": 28858289404,
+    "hosting_bytes": 8211180688,
+    "hosting_expected_md5": "6f92b7f9f4d9f47b51a10fff3ec40ad1",
+    "schema_sample_bytes": 32768,
+    "sample_http_status": 206,
+    "sample_content_range": "bytes0-32767/8211180688",
+    "full_file_acquired": false,
+    "full_file_checksum_verified": false
+  },
+  "numbered_figures": 22,
+  "visual_physical_pages": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    15,
+    16,
+    17
+  ],
+  "tables_visual_inspection_complete": true,
+  "numbered_tables": 8,
+  "table_visual_physical_pages": [
+    6,
+    9,
+    18,
+    19,
+    20,
+    21,
+    22
+  ]
+}

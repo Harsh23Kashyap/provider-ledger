@@ -1,0 +1,905 @@
+{
+  "source": "Paper AppendixF/Table5; historical context only, not exact release-reproduction target",
+  "countries": [
+    {
+      "country": "AE",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1937",
+      "published_rank": 28
+    },
+    {
+      "country": "AF",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.0904",
+      "published_rank": 128
+    },
+    {
+      "country": "AL",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1806",
+      "published_rank": 33
+    },
+    {
+      "country": "AM",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1103",
+      "published_rank": 103
+    },
+    {
+      "country": "AO",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1623",
+      "published_rank": 44
+    },
+    {
+      "country": "AR",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.0928",
+      "published_rank": 124
+    },
+    {
+      "country": "AT",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0816",
+      "published_rank": 140
+    },
+    {
+      "country": "AU",
+      "continent_as_published": "OC",
+      "published_hosting_score": "0.1504",
+      "published_rank": 55
+    },
+    {
+      "country": "AZ",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1743",
+      "published_rank": 38
+    },
+    {
+      "country": "BA",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1121",
+      "published_rank": 102
+    },
+    {
+      "country": "BD",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1971",
+      "published_rank": 27
+    },
+    {
+      "country": "BE",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.088",
+      "published_rank": 130
+    },
+    {
+      "country": "BF",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1018",
+      "published_rank": 115
+    },
+    {
+      "country": "BG",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1188",
+      "published_rank": 99
+    },
+    {
+      "country": "BH",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2151",
+      "published_rank": 21
+    },
+    {
+      "country": "BJ",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1244",
+      "published_rank": 89
+    },
+    {
+      "country": "BN",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1983",
+      "published_rank": 26
+    },
+    {
+      "country": "BO",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.1335",
+      "published_rank": 77
+    },
+    {
+      "country": "BR",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.1446",
+      "published_rank": 63
+    },
+    {
+      "country": "BW",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1727",
+      "published_rank": 40
+    },
+    {
+      "country": "BY",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0766",
+      "published_rank": 143
+    },
+    {
+      "country": "CA",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1308",
+      "published_rank": 82
+    },
+    {
+      "country": "CD",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1219",
+      "published_rank": 92
+    },
+    {
+      "country": "CH",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0842",
+      "published_rank": 137
+    },
+    {
+      "country": "CI",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1247",
+      "published_rank": 88
+    },
+    {
+      "country": "CL",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.1213",
+      "published_rank": 94
+    },
+    {
+      "country": "CM",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.131",
+      "published_rank": 81
+    },
+    {
+      "country": "CO",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.1044",
+      "published_rank": 110
+    },
+    {
+      "country": "CR",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1287",
+      "published_rank": 83
+    },
+    {
+      "country": "CU",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1459",
+      "published_rank": 62
+    },
+    {
+      "country": "CY",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1418",
+      "published_rank": 66
+    },
+    {
+      "country": "CZ",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0561",
+      "published_rank": 146
+    },
+    {
+      "country": "DE",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0947",
+      "published_rank": 121
+    },
+    {
+      "country": "DK",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.101",
+      "published_rank": 117
+    },
+    {
+      "country": "DO",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1511",
+      "published_rank": 53
+    },
+    {
+      "country": "DZ",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.2126",
+      "published_rank": 23
+    },
+    {
+      "country": "EC",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.1192",
+      "published_rank": 98
+    },
+    {
+      "country": "EE",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.097",
+      "published_rank": 120
+    },
+    {
+      "country": "EG",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.2155",
+      "published_rank": 20
+    },
+    {
+      "country": "ES",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0918",
+      "published_rank": 125
+    },
+    {
+      "country": "ET",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1764",
+      "published_rank": 34
+    },
+    {
+      "country": "FI",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0815",
+      "published_rank": 141
+    },
+    {
+      "country": "FR",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1069",
+      "published_rank": 106
+    },
+    {
+      "country": "GA",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1232",
+      "published_rank": 90
+    },
+    {
+      "country": "GB",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1463",
+      "published_rank": 60
+    },
+    {
+      "country": "GE",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1086",
+      "published_rank": 104
+    },
+    {
+      "country": "GH",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1608",
+      "published_rank": 45
+    },
+    {
+      "country": "GP",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1011",
+      "published_rank": 116
+    },
+    {
+      "country": "GR",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1319",
+      "published_rank": 79
+    },
+    {
+      "country": "GT",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.134",
+      "published_rank": 76
+    },
+    {
+      "country": "HK",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.118",
+      "published_rank": 100
+    },
+    {
+      "country": "HN",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1545",
+      "published_rank": 49
+    },
+    {
+      "country": "HR",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0931",
+      "published_rank": 123
+    },
+    {
+      "country": "HT",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1359",
+      "published_rank": 73
+    },
+    {
+      "country": "HU",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0604",
+      "published_rank": 145
+    },
+    {
+      "country": "ID",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.3258",
+      "published_rank": 2
+    },
+    {
+      "country": "IE",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1398",
+      "published_rank": 68
+    },
+    {
+      "country": "IL",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.132",
+      "published_rank": 78
+    },
+    {
+      "country": "IN",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.16",
+      "published_rank": 47
+    },
+    {
+      "country": "IQ",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.249",
+      "published_rank": 5
+    },
+    {
+      "country": "IR",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.0411",
+      "published_rank": 150
+    },
+    {
+      "country": "IS",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1025",
+      "published_rank": 112
+    },
+    {
+      "country": "IT",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0859",
+      "published_rank": 135
+    },
+    {
+      "country": "JM",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1702",
+      "published_rank": 41
+    },
+    {
+      "country": "JO",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2198",
+      "published_rank": 16
+    },
+    {
+      "country": "JP",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1036",
+      "published_rank": 111
+    },
+    {
+      "country": "KE",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1431",
+      "published_rank": 65
+    },
+    {
+      "country": "KG",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.0868",
+      "published_rank": 134
+    },
+    {
+      "country": "KH",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2299",
+      "published_rank": 9
+    },
+    {
+      "country": "KR",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.0825",
+      "published_rank": 139
+    },
+    {
+      "country": "KW",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2228",
+      "published_rank": 13
+    },
+    {
+      "country": "KZ",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.079",
+      "published_rank": 142
+    },
+    {
+      "country": "LA",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2526",
+      "published_rank": 4
+    },
+    {
+      "country": "LB",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2219",
+      "published_rank": 15
+    },
+    {
+      "country": "LK",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1749",
+      "published_rank": 37
+    },
+    {
+      "country": "LT",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1286",
+      "published_rank": 84
+    },
+    {
+      "country": "LU",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.108",
+      "published_rank": 105
+    },
+    {
+      "country": "LV",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0873",
+      "published_rank": 132
+    },
+    {
+      "country": "LY",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.2462",
+      "published_rank": 6
+    },
+    {
+      "country": "MA",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1852",
+      "published_rank": 30
+    },
+    {
+      "country": "MD",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0876",
+      "published_rank": 131
+    },
+    {
+      "country": "ME",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.102",
+      "published_rank": 113
+    },
+    {
+      "country": "MG",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1318",
+      "published_rank": 80
+    },
+    {
+      "country": "MK",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1192",
+      "published_rank": 97
+    },
+    {
+      "country": "ML",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1193",
+      "published_rank": 96
+    },
+    {
+      "country": "MM",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2641",
+      "published_rank": 3
+    },
+    {
+      "country": "MN",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.136",
+      "published_rank": 72
+    },
+    {
+      "country": "MO",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.0839",
+      "published_rank": 138
+    },
+    {
+      "country": "MQ",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1007",
+      "published_rank": 118
+    },
+    {
+      "country": "MT",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1462",
+      "published_rank": 61
+    },
+    {
+      "country": "MU",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1737",
+      "published_rank": 39
+    },
+    {
+      "country": "MV",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1823",
+      "published_rank": 32
+    },
+    {
+      "country": "MW",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1603",
+      "published_rank": 46
+    },
+    {
+      "country": "MX",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1203",
+      "published_rank": 95
+    },
+    {
+      "country": "MY",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2143",
+      "published_rank": 22
+    },
+    {
+      "country": "MZ",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1519",
+      "published_rank": 52
+    },
+    {
+      "country": "NA",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1508",
+      "published_rank": 54
+    },
+    {
+      "country": "NG",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1493",
+      "published_rank": 57
+    },
+    {
+      "country": "NI",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1537",
+      "published_rank": 50
+    },
+    {
+      "country": "NL",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1062",
+      "published_rank": 109
+    },
+    {
+      "country": "NO",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0937",
+      "published_rank": 122
+    },
+    {
+      "country": "NP",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2167",
+      "published_rank": 18
+    },
+    {
+      "country": "NZ",
+      "continent_as_published": "OC",
+      "published_hosting_score": "0.1524",
+      "published_rank": 51
+    },
+    {
+      "country": "OM",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2287",
+      "published_rank": 10
+    },
+    {
+      "country": "PA",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1495",
+      "published_rank": 56
+    },
+    {
+      "country": "PE",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.1218",
+      "published_rank": 93
+    },
+    {
+      "country": "PG",
+      "continent_as_published": "OC",
+      "published_hosting_score": "0.1755",
+      "published_rank": 36
+    },
+    {
+      "country": "PH",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1934",
+      "published_rank": 29
+    },
+    {
+      "country": "PK",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.23",
+      "published_rank": 8
+    },
+    {
+      "country": "PL",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0887",
+      "published_rank": 129
+    },
+    {
+      "country": "PR",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1478",
+      "published_rank": 59
+    },
+    {
+      "country": "PS",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2254",
+      "published_rank": 12
+    },
+    {
+      "country": "PT",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1065",
+      "published_rank": 108
+    },
+    {
+      "country": "PY",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.1359",
+      "published_rank": 74
+    },
+    {
+      "country": "QA",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2161",
+      "published_rank": 19
+    },
+    {
+      "country": "RE",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.114",
+      "published_rank": 101
+    },
+    {
+      "country": "RO",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0869",
+      "published_rank": 133
+    },
+    {
+      "country": "RS",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0905",
+      "published_rank": 127
+    },
+    {
+      "country": "RU",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0554",
+      "published_rank": 147
+    },
+    {
+      "country": "RW",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1275",
+      "published_rank": 85
+    },
+    {
+      "country": "SA",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2282",
+      "published_rank": 11
+    },
+    {
+      "country": "SD",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.2188",
+      "published_rank": 17
+    },
+    {
+      "country": "SE",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1018",
+      "published_rank": 114
+    },
+    {
+      "country": "SG",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2003",
+      "published_rank": 24
+    },
+    {
+      "country": "SI",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0645",
+      "published_rank": 144
+    },
+    {
+      "country": "SK",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.0497",
+      "published_rank": 148
+    },
+    {
+      "country": "SN",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1273",
+      "published_rank": 86
+    },
+    {
+      "country": "SO",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1991",
+      "published_rank": 25
+    },
+    {
+      "country": "SV",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1374",
+      "published_rank": 71
+    },
+    {
+      "country": "SY",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2379",
+      "published_rank": 7
+    },
+    {
+      "country": "TG",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1266",
+      "published_rank": 87
+    },
+    {
+      "country": "TH",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.3548",
+      "published_rank": 1
+    },
+    {
+      "country": "TJ",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.0844",
+      "published_rank": 136
+    },
+    {
+      "country": "TM",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.0461",
+      "published_rank": 149
+    },
+    {
+      "country": "TN",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1848",
+      "published_rank": 31
+    },
+    {
+      "country": "TR",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1394",
+      "published_rank": 70
+    },
+    {
+      "country": "TT",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1755",
+      "published_rank": 35
+    },
+    {
+      "country": "TW",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.0914",
+      "published_rank": 126
+    },
+    {
+      "country": "TZ",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1395",
+      "published_rank": 69
+    },
+    {
+      "country": "UA",
+      "continent_as_published": "EU",
+      "published_hosting_score": "0.1228",
+      "published_rank": 91
+    },
+    {
+      "country": "UG",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1406",
+      "published_rank": 67
+    },
+    {
+      "country": "US",
+      "continent_as_published": "NA",
+      "published_hosting_score": "0.1358",
+      "published_rank": 75
+    },
+    {
+      "country": "UY",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.1066",
+      "published_rank": 107
+    },
+    {
+      "country": "UZ",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.0978",
+      "published_rank": 119
+    },
+    {
+      "country": "VE",
+      "continent_as_published": "SA",
+      "published_hosting_score": "0.1488",
+      "published_rank": 58
+    },
+    {
+      "country": "VN",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.1694",
+      "published_rank": 42
+    },
+    {
+      "country": "YE",
+      "continent_as_published": "AS",
+      "published_hosting_score": "0.2219",
+      "published_rank": 14
+    },
+    {
+      "country": "ZA",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1549",
+      "published_rank": 48
+    },
+    {
+      "country": "ZM",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1653",
+      "published_rank": 43
+    },
+    {
+      "country": "ZW",
+      "continent_as_published": "AF",
+      "published_hosting_score": "0.1443",
+      "published_rank": 64
+    }
+  ]
+}

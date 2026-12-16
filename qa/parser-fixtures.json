@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "authored_fixture_rows": 11,
+  "released_measurement_outcomes_read": false,
+  "checks": [
+    "Rankboundary10000included10001excluded0invalid",
+    "NamibiaNAretained",
+    "Missingproviderexcludeswholeoriginincludingknownrows",
+    "Emptyoriginreported",
+    "Non-targetcountryexcluded",
+    "Quotedfieldpreserved",
+    "Repeatedrowsretainedwithcount",
+    "Multihomedoriginretained",
+    "Changedheaderrejected",
+    "Bytebudgetenforced"
+  ]
+}

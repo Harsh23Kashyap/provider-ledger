@@ -1,0 +1,32 @@
+{
+  "url": "https://zenodo.org/api/records/15733582/files/hosting.csv/content",
+  "bytes": 8211180688,
+  "md5": "6f92b7f9f4d9f47b51a10fff3ec40ad1",
+  "header": [
+    "",
+    "crux_origin",
+    "crux_rank_magn",
+    "crux_country",
+    "crux_continent",
+    "crux_region",
+    "crux_origin_pstld",
+    "crux_tld",
+    "crux_domain",
+    "global_tag",
+    "ipv4",
+    "asn",
+    "geo_cc",
+    "geo_continent",
+    "geo_anycast_cc",
+    "geo_anycast_continent",
+    "org_id",
+    "asn_name",
+    "org_name",
+    "org_country",
+    "org_continent",
+    "org_region",
+    "org_category"
+  ],
+  "license": "CC-BY-4.0",
+  "record": "https://doi.org/10.5281/zenodo.15733582"
+}

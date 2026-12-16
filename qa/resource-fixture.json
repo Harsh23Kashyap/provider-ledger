@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "authored_rows": 100000,
+  "authored_origins": 25000,
+  "elapsed_seconds": 0.6191355420014588,
+  "sqlite_bytes": 4345856,
+  "csv_bytes": 6044520,
+  "scope": "This fixture does not prove full release resource fit. Fullrun enforces independent4GiBstore/2GiBreserve/18000s budgets.",
+  "real_measurements_aggregated": false
+}

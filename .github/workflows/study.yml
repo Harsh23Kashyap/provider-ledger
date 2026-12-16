@@ -1,0 +1,43 @@
+name: Frozen full-source hosting accounting study
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: first-hosting-study
+  cancel-in-progress: false
+jobs:
+  study:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check frozen bytes and authored gates
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          for n,h in json.loads(Path('FREEZE.json').read_text())['files'].items():
+              assert hashlib.sha256(Path(n).read_bytes()).hexdigest()==h,n
+          PY
+          python check_accounting_fixtures.py
+          python check_parser_fixtures.py
+          python check_resource_fixture.py
+          python check_validator_fixture.py
+          git checkout -- qa/accounting-fixtures.json qa/parser-fixtures.json qa/resource-fixture.json qa/validator-fixture.json
+      - name: Stream complete source and aggregate frozen cohort
+        run: python run_study.py first-results
+      - name: Independently verify saved origin evidence
+        run: python validate_results.py first-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: first-hosting-evidence
+          retention-days: 90
+          path: |
+            first-results/*.json
+            first-results/*.jsonl.gz
+            first-results/*.txt

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "scope": "Authored arithmetic fixtures only; parser/resource/full-data gates pending",
+  "checks": [
+    "Repeated observations change record HHI but not distinct/fractional units",
+    "Multihomed fractional allocation checked against5/8",
+    "No invalid finite-count fractional EMD claim",
+    "NamibiaNA retained as country identity",
+    "Missing target country leaves primary incomplete"
+  ],
+  "released_data_aggregated": false
+}
