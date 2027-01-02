@@ -16,3 +16,10 @@ h1,h2{overflow-wrap:anywhere}.intro>*,.coverage-opening>*,.section-head>*{min-wi
   #workspace select { width: 100%; }
   #workspace select:focus-visible { outline-offset: -3px; }
 }
+
+.phone-hhi-axes { display: none; }
+
+@media (max-width: 40rem) {
+  #country-chart text { display: none; }
+  .phone-hhi-axes { display: grid; gap: 0.25rem; margin-block: 0.375rem; font-size: 0.875rem; }
+}
